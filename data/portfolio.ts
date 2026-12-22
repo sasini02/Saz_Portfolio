@@ -1,0 +1,223 @@
+// All site content lives here. Components only render it.
+// Text wrapped in **double stars** is shown highlighted.
+
+export type Experience = {
+  tab: string;
+  role: string;
+  company: string;
+  date: string;
+  points: string[];
+  tags?: string[];
+};
+
+export type ProjectLink = { label: string; url: string };
+
+export type Project = {
+  title: string;
+  desc: string;
+  tags: string[];
+  github?: string;
+  live?: string;
+  links?: ProjectLink[];
+};
+
+export type FeaturedProject = Project & {
+  kicker: string;
+  emoji: string;
+  bg: string;
+  image?: string;
+};
+
+export type DesignPiece = { title: string; tag?: string; image?: string };
+
+export type LearningItem = { when: string; title: string; where: string };
+
+export type Certification = {
+  name: string;
+  issuer: string;
+  badge: string;
+  date?: string;
+  credentialId?: string;
+  url?: string;
+};
+
+export const site = {
+  name: "Sasini Namodya",
+  logo: "sasini",
+  title: "Sasini Namodya — Software Engineer",
+  description:
+    "Sasini Namodya — full-stack developer and BSc Computing undergraduate from Galle, Sri Lanka.",
+  themeColor: "#0d0b1e",
+  badge: "Open to SE internships & associate roles",
+  email: "sasininamodya@gmail.com",
+  resume: "/assets/Sasini_Namodya_CV.pdf", // TODO: add the CV PDF to public/assets/
+  socials: {
+    github: "https://github.com/sasini02",
+    linkedin: "https://www.linkedin.com/in/sasini-namodya/",
+  },
+  nav: [
+    { label: "Home", href: "#home" },
+    { label: "About", href: "#about" },
+    { label: "Experience", href: "#experience" },
+    { label: "Projects", href: "#projects" },
+    { label: "Design", href: "#design" },
+    { label: "Contact", href: "#contact" },
+  ],
+};
+
+export const hero = {
+  hi: "hi,",
+  name: "sasini",
+  here: "here.",
+  primary: "Say hi!",
+  resume: "Resume",
+};
+
+export const heroSub =
+  "Full-stack developer and BSc Computing undergrad from **Galle, Sri Lanka**. I build web apps end to end, test them like a QA engineer would, and make small calm things for the internet on the side.";
+
+export const heroStack = [
+  "React",
+  "Next.js",
+  "TypeScript",
+  "JavaScript",
+  "Node.js",
+  "Express",
+  "MongoDB",
+  "Supabase",
+  "PostgreSQL",
+  "Tailwind CSS",
+  "Redux Toolkit",
+  "Playwright",
+  "Vitest",
+  "PHP",
+  "Git",
+  "Adobe Illustrator",
+];
+
+export const about = {
+  paragraphs: [
+    "I'm a final-stretch **BSc (Hons) Computing** student at NIBM Galle, after completing my **HND in Software Engineering**. I recently finished a full-stack developer internship at **Platform X Global**, where I shipped features across the front end and back end.",
+    "I'm also an **ISTQB CTFL** certified tester, so I care about code that doesn't just work on my machine. Here are some technologies I've been working with:",
+  ],
+  tech: [
+    "JavaScript / TypeScript",
+    "React & Next.js",
+    "Node.js",
+    "Supabase / SQL",
+    "Mobile development",
+    "Manual & automated testing",
+  ],
+  outro:
+    "Outside of coursework I learn by building: right now that's **Glowjar** with my team, and **Solar Pulse** as a solo self-learning project. And when I'm not coding, I design in **Adobe Illustrator** just for fun.",
+  photo: "", // TODO: add a photo to public/assets/ and set the path here, e.g. "/assets/sasini.jpg"
+  initials: "SN",
+};
+
+export const experience: Experience[] = [
+  {
+    tab: "Platform X Global",
+    role: "Full-Stack Developer Intern",
+    company: "Platform X Global",
+    date: "2025 – 2026",
+    // TODO: replace these placeholder bullets with real work and impact
+    points: [
+      "Built and maintained features across the front end and back end of production web applications.",
+      "Worked with the team on API integration, database work and bug fixes through the full development cycle.",
+      "Applied testing practice to catch issues before release.",
+    ],
+    tags: ["React", "Node.js", "REST APIs", "Git"],
+  },
+];
+
+export const featured: FeaturedProject[] = [
+  {
+    title: "Solar Pulse",
+    kicker: "Featured · Self-learning",
+    emoji: "☀️",
+    bg: "linear-gradient(135deg,#1c1838 0%,#a3472f 70%,#ffb38a 120%)",
+    image: "/assets/projects/solar-pulse.jpg", // TODO: add the 1280×800 screenshot
+    desc: "A full-stack app for managing and monitoring solar energy production, split into a React front end, an Express back end and a separate data API. It has sign-in with Clerk, Stripe payments, scheduled data jobs and charts of energy output.",
+    tags: ["React", "Redux Toolkit", "Tailwind", "Express", "MongoDB", "TypeScript", "Clerk", "Stripe"],
+    github: "https://github.com/sasini02/solar-pulse-fed-4-front-end",
+    links: [
+      { label: "Back end", url: "https://github.com/sasini02/solar-pulse-fed-4-back-end" },
+      { label: "Data API", url: "https://github.com/sasini02/solar-pulse-fed-4-data-api" },
+    ],
+    live: "https://solar-pulse-sasini.netlify.app/",
+  },
+  {
+    title: "Glowjar",
+    kicker: "Featured · Fun project",
+    emoji: "🫙",
+    bg: "linear-gradient(135deg,#2a2160 0%,#5b3fa0 55%,#f2b35b 120%)",
+    image: "/assets/projects/glowjar.jpg", // TODO: add the 1280×800 screenshot
+    desc: "A just-for-fun side project with my team: a calm, anonymous diary of small wins ✨ Keep wins private or share them in a gentle feed, build a daily streak, check in on your mood, write letters to your future self, and get your own wins brought back to you on hard days, with a breathing exercise. Installable as an offline-ready PWA.",
+    tags: ["Next.js", "TypeScript", "Supabase", "PostgreSQL", "Tailwind", "PWA", "Vitest"],
+    github: "https://github.com/sasini02/GlowJar",
+    live: "https://glow-jar-theta.vercel.app",
+  },
+];
+
+export const projects: Project[] = [
+  {
+    title: "Soori Travels",
+    desc: "A tour-booking website for exploring Sri Lanka, built as a team final project. Visitors browse packages like Wildlife Paradise and Cinnamon Wellness Retreat, sign up, manage a profile and go through a payment page.",
+    tags: ["HTML", "SCSS", "JavaScript"],
+    github: "https://github.com/sasini02/Soori-Travels---Final-Project",
+  },
+  {
+    title: "Paws & Claws",
+    desc: "A pet care website with a PHP back end. Pet owners can register, log in to a dashboard to book appointments and see past bookings, and reach the clinic through a contact form.",
+    tags: ["PHP", "JavaScript", "SCSS", "HTML"],
+    github: "https://github.com/sasini02/Paws-and-Claws",
+  },
+  {
+    title: "HelmetDetect",
+    desc: "Real-time helmet detection for road safety, built as a team project for the Digital Image Processing module at NIBM. We annotated images with LabelImg and trained a YOLOv5 model in Google Colab.",
+    tags: ["YOLOv5", "Computer vision", "Google Colab"],
+    // The original team repo (hers is a fork).
+    github: "https://github.com/supunsathsara/HelmetDetect",
+    links: [{ label: "Demo", url: "https://www.youtube.com/watch?v=xVo9erXTSBQ" }],
+  },
+];
+
+export const certifications: Certification[] = [
+  {
+    name: "Certified Tester Foundation Level (CTFL)",
+    issuer: "ISTQB",
+    badge: "CTFL",
+    date: "", // TODO (optional): year
+    credentialId: "", // TODO (optional)
+    url: "", // TODO (optional): verify link
+  },
+];
+
+export const learning: LearningItem[] = [
+  { when: "Expected 2027", title: "BSc (Hons) Computing", where: "NIBM Galle" },
+  { when: "Completed", title: "HND in Software Engineering", where: "NIBM" },
+];
+
+export const design = {
+  intro:
+    "When I'm not writing code, I'm in Adobe Illustrator making things just for fun. A few pieces I've made:",
+  // TODO: export Illustrator pieces to public/assets/designs/ and fill in titles, tags and images
+  pieces: [
+    { title: "Design title", tag: "Illustration" },
+    { title: "Design title", tag: "Logo" },
+    { title: "Design title", tag: "Poster" },
+    { title: "Design title", tag: "Illustration" },
+    { title: "Design title", tag: "Icon set" },
+    { title: "Design title", tag: "Typography" },
+  ] as DesignPiece[],
+  moreLink: "", // optional: Behance, Dribbble or Instagram
+  moreLabel: "Explore more",
+};
+
+export const contact = {
+  label: "/ what's next?",
+  title: "Let's build something.",
+  text: "I'm looking for a software engineering internship or associate role. Whether it's an opportunity, a question or just a hello, my inbox is open.",
+  button: "Say hello ✦",
+  footer: "Designed & built by Sasini Namodya",
+};
