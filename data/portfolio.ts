@@ -97,19 +97,19 @@ export const heroStack = [
 
 export const about = {
   paragraphs: [
-    "I'm a final-stretch **BSc (Hons) Computing** student at NIBM Galle, after completing my **HND in Software Engineering**. I recently finished a full-stack developer internship at **Platform X Global**, where I shipped features across the front end and back end.",
-    "I'm also an **ISTQB CTFL** certified tester, so I care about code that doesn't just work on my machine. Here are some technologies I've been working with:",
+    "I'm the developer who builds the feature and then immediately tries to break it. I'll graduate with my **BSc (Hons) Computing** in 2027, and I've already spent a year in the real world as a full-stack intern at **Platform X Global**, building features, squashing front-end bugs and shipping with an Agile/Scrum team.",
+    "Give me an idea and I'll take it all the way: **API, auth, UI, tests, deploy**. My go-to toolkit:",
   ],
   tech: [
     "JavaScript / TypeScript",
     "React & Next.js",
-    "Node.js",
-    "Supabase / SQL",
-    "Mobile development",
-    "Manual & automated testing",
+    "Node.js & REST APIs",
+    "MongoDB & Supabase",
+    "Playwright & Postman",
+    "Git, GitHub & Agile/Scrum",
   ],
   outro:
-    "Outside of coursework I learn by building: right now that's **Glowjar** with my team, and **Solar Pulse** as a solo self-learning project. And when I'm not coding, I design in **Adobe Illustrator** just for fun.",
+    "And because I'm an **ISTQB-certified tester**, I don't stop at \"it works on my machine\". I'm looking for a team that cares about building things properly, and I'll bring the curiosity, the energy and the test cases.",
   photo: "/assets/sasini.jpg",
   initials: "SN",
 };
