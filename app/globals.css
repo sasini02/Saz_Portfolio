@@ -1121,6 +1121,20 @@ strong {
   font-size: 0.95rem;
 }
 
+.timeline-note {
+  position: relative;
+  padding-left: 18px;
+  margin-top: 4px;
+  font-size: 0.9rem;
+}
+
+.timeline-note::before {
+  content: "▹";
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+}
+
 /* Design gallery */
 
 .design-intro {

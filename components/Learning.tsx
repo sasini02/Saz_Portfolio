@@ -12,6 +12,11 @@ export default function Learning() {
             <p className="timeline-when">{item.when}</p>
             <h3 className="timeline-title">{item.title}</h3>
             <p className="timeline-where">{item.where}</p>
+            {item.notes?.map((note) => (
+              <p key={note} className="timeline-note">
+                {note}
+              </p>
+            ))}
           </Reveal>
         ))}
       </ol>

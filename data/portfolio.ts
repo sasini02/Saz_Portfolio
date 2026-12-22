@@ -30,7 +30,7 @@ export type FeaturedProject = Project & {
 
 export type DesignPiece = { title: string; tag?: string; image?: string };
 
-export type LearningItem = { when: string; title: string; where: string };
+export type LearningItem = { when: string; title: string; where: string; notes?: string[] };
 
 export type Certification = {
   name: string;
@@ -74,7 +74,7 @@ export const hero = {
 };
 
 export const heroSub =
-  "Full-stack developer and BSc Computing undergrad from **Galle, Sri Lanka**. I build web apps end to end, test them like a QA engineer would, and make small calm things for the internet on the side.";
+  "Part developer, part bug hunter, part doodler. I'm a BSc Computing undergrad who spent a year at **Platform X Global** building full-stack web apps with React, Next.js and Node.js. I'm also an **ISTQB-certified tester**, so my code gets poked before yours does, and when I log off, I'm drawing in Adobe Illustrator.";
 
 export const heroStack = [
   "React",
@@ -226,8 +226,24 @@ export const certifications: Certification[] = [
 ];
 
 export const learning: LearningItem[] = [
-  { when: "Expected 2027", title: "BSc (Hons) Computing", where: "NIBM Galle" },
-  { when: "Completed", title: "HND in Software Engineering", where: "NIBM" },
+  {
+    when: "Expected graduation 2027",
+    title: "BSc (Hons) Computing",
+    where: "National Institute of Business Management (NIBM) · Galle, Sri Lanka",
+    notes: ["Completed Higher National Diploma in Software Engineering", "Current GPA: 3.3"],
+  },
+  {
+    when: "2020 (2021)",
+    title: "G.C.E A/L Examination",
+    where: "Sanghamiththa Balika Vidyalaya · Galle, Sri Lanka",
+    notes: ["Mathematics Stream"],
+  },
+  {
+    when: "2017",
+    title: "G.C.E O/L Examination",
+    where: "Sanghamiththa Balika Vidyalaya · Galle, Sri Lanka",
+    notes: ["Results: 8 A passes and 1 B pass"],
+  },
 ];
 
 export const design = {
