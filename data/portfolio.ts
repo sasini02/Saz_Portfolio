@@ -137,7 +137,7 @@ export const featured: FeaturedProject[] = [
     kicker: "Featured · Self-learning",
     emoji: "☀️",
     bg: "linear-gradient(135deg,#1c1838 0%,#a3472f 70%,#ffb38a 120%)",
-    image: "/assets/projects/solar-pulse.jpg", // TODO: add the 1280×800 screenshot
+    image: "/assets/projects/solar-pulse.jpg",
     desc: "A full-stack app for managing and monitoring solar energy production, split into a React front end, an Express back end and a separate data API. It has sign-in with Clerk, Stripe payments, scheduled data jobs and charts of energy output.",
     tags: ["React", "Redux Toolkit", "Tailwind", "Express", "MongoDB", "TypeScript", "Clerk", "Stripe"],
     github: "https://github.com/sasini02/solar-pulse-fed-4-front-end",
@@ -145,14 +145,14 @@ export const featured: FeaturedProject[] = [
       { label: "Back end", url: "https://github.com/sasini02/solar-pulse-fed-4-back-end" },
       { label: "Data API", url: "https://github.com/sasini02/solar-pulse-fed-4-data-api" },
     ],
-    live: "https://solar-pulse-sasini.netlify.app/",
+    live: "https://fed-4-front-end-saz.netlify.app/",
   },
   {
     title: "Glowjar",
     kicker: "Featured · Fun project",
     emoji: "🫙",
     bg: "linear-gradient(135deg,#2a2160 0%,#5b3fa0 55%,#f2b35b 120%)",
-    image: "/assets/projects/glowjar.jpg", // TODO: add the 1280×800 screenshot
+    image: "/assets/projects/glowjar.jpg",
     desc: "A just-for-fun side project with my team: a calm, anonymous diary of small wins ✨ Keep wins private or share them in a gentle feed, build a daily streak, check in on your mood, write letters to your future self, and get your own wins brought back to you on hard days, with a breathing exercise. Installable as an offline-ready PWA.",
     tags: ["Next.js", "TypeScript", "Supabase", "PostgreSQL", "Tailwind", "PWA", "Vitest"],
     github: "https://github.com/sasini02/GlowJar",
