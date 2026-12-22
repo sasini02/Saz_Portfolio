@@ -50,7 +50,7 @@ export const site = {
   themeColor: "#0d0b1e",
   badge: "Open to SE internships & associate roles",
   email: "sasininamodya@gmail.com",
-  resume: "/assets/Sasini_Namodya_CV.pdf", // TODO: add the CV PDF to public/assets/
+  resume: "/assets/Sasini_Namodya_CV.pdf",
   socials: {
     github: "https://github.com/sasini02",
     linkedin: "https://www.linkedin.com/in/sasini-namodya/",
@@ -110,7 +110,7 @@ export const about = {
   ],
   outro:
     "Outside of coursework I learn by building: right now that's **Glowjar** with my team, and **Solar Pulse** as a solo self-learning project. And when I'm not coding, I design in **Adobe Illustrator** just for fun.",
-  photo: "", // TODO: add a photo to public/assets/ and set the path here, e.g. "/assets/sasini.jpg"
+  photo: "/assets/sasini.jpg",
   initials: "SN",
 };
 
@@ -119,14 +119,15 @@ export const experience: Experience[] = [
     tab: "Platform X Global",
     role: "Full-Stack Developer Intern",
     company: "Platform X Global",
-    date: "2025 – 2026",
-    // TODO: replace these placeholder bullets with real work and impact
+    date: "Sep 2025 – Sep 2026",
     points: [
-      "Built and maintained features across the front end and back end of production web applications.",
-      "Worked with the team on API integration, database work and bug fixes through the full development cycle.",
-      "Applied testing practice to catch issues before release.",
+      "Developed, tested, debugged and maintained 15+ software features using React, Node.js and modern full-stack technologies across the development lifecycle.",
+      "Debugged and resolved 30+ front-end issues, improving application stability, performance and user experience.",
+      "Worked in a cross-functional Agile/Scrum team, contributing in sprint planning, brainstorming sessions and daily stand-ups to deliver features on time.",
+      "Deployed and maintained web application features on Netlify.",
+      "Used Git and GitHub for version control, pull requests and code reviews, giving teammates clear feedback on code.",
     ],
-    tags: ["React", "Node.js", "REST APIs", "Git"],
+    tags: ["React", "Node.js", "REST APIs", "Netlify", "Git", "Agile/Scrum"],
   },
 ];
 
@@ -188,8 +189,39 @@ export const certifications: Certification[] = [
     issuer: "ISTQB",
     badge: "CTFL",
     date: "", // TODO (optional): year
-    credentialId: "", // TODO (optional)
+    credentialId: "SL-CTFL-2505-6388",
     url: "", // TODO (optional): verify link
+  },
+  {
+    name: "Postman API Fundamentals Student Expert",
+    issuer: "Postman",
+    badge: "API",
+  },
+  {
+    name: "Introduction to Linux (LFS101)",
+    issuer: "The Linux Foundation",
+    badge: "LFS101",
+    credentialId: "LF-al0efotnf9",
+  },
+  {
+    name: "Database Foundations (DFO)",
+    issuer: "Oracle Academy",
+    badge: "DFO",
+  },
+  {
+    name: "Introduction to Playwright",
+    issuer: "Test Automation University",
+    badge: "PW",
+  },
+  {
+    name: "Advanced Playwright",
+    issuer: "Test Automation University",
+    badge: "PW+",
+  },
+  {
+    name: "Web Element Locator Strategies",
+    issuer: "Test Automation University",
+    badge: "LOC",
   },
 ];
 
